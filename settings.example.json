@@ -1,0 +1,51 @@
+{
+  "endpoint_transport": {
+    "auth": "bearer",
+    "base_url": "http://127.0.0.1:8914/v1"
+  },
+  "mcpServers": {
+    "context7": {
+      "httpUrl": "https://mcp.context7.com/mcp"
+    },
+    "deepwiki": {
+      "httpUrl": "https://mcp.deepwiki.com/mcp"
+    }
+  },
+  "model_catalog": [
+    {
+      "context_limit": 128000,
+      "display_label": "z-ai/glm-5.3:free",
+      "display_order": 0,
+      "is_default": true,
+      "model_id": "z-ai/glm-5.3:free",
+      "output_limit": 16384,
+      "profile_id": "tbh",
+      "provider_id": "meta",
+      "visibility": "visible"
+    },
+    {
+      "context_limit": 128000,
+      "display_label": "nvidia/nemotron-3-ultra:free",
+      "display_order": 1,
+      "is_default": false,
+      "model_id": "nvidia/nemotron-3-ultra:free",
+      "output_limit": 16384,
+      "profile_id": "tbh",
+      "provider_id": "meta",
+      "visibility": "visible"
+    },
+    {
+      "context_limit": 128000,
+      "display_label": "anthropic/claude-sonnet-5.5",
+      "display_order": 2,
+      "is_default": false,
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "output_limit": 16384,
+      "profile_id": "tbh",
+      "provider_id": "meta",
+      "visibility": "visible"
+    }
+  ],
+  "provider": "meta",
+  "schema_version": 1
+}
